@@ -3,7 +3,7 @@
 
 package:
   name: r-fd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9fdcb54559a4d5dbcbfb5e9d217ec266becc821b8a570f3c83ce802fdefbb163
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
